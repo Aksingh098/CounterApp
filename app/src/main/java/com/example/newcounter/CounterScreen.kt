@@ -28,6 +28,7 @@ fun CounterScreen(
 ){
     var counter by remember { mutableStateOf(0) }
 
+
     Column(
         modifier = Modifier
             .fillMaxSize(),
@@ -46,7 +47,8 @@ fun CounterScreen(
         )
         Text(
             text = counter.toString(),
-            fontSize = 200.sp
+            fontSize = 200.sp,
+            color = if(counter>=10 && counter<=20) Color.Yellow else if (counter>20)Color.Red else Color.Black
         )
 
         Row {
